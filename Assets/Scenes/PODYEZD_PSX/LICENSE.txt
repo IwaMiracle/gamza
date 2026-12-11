@@ -1,0 +1,26 @@
+PODYEZD PSX: Free Post-Soviet Stairwell Kit
+License terms
+
+The author keeps the copyright in this kit. By downloading it, you get a
+worldwide, royalty-free, non-exclusive license on the terms below.
+
+YOU CAN
+- Use the models, textures and demo files in personal and commercial projects,
+  including games, films, animations, renders and other digital media.
+- Modify them in any way for those projects.
+
+YOU CAN'T
+- Sell, share or redistribute the models or textures as assets, whether
+  original or modified, on their own or as part of another asset pack,
+  template or library, for free or for money.
+- Claim that you created the original kit.
+
+Shipping the assets inside a finished project is allowed, as long as people
+can't readily extract them to reuse as assets.
+
+CREDIT
+Credit is appreciated but not required.
+
+NO WARRANTY
+The kit is provided "as is", without warranty of any kind. The author isn't
+liable for any damage arising from its use.
